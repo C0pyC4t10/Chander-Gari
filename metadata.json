@@ -1,0 +1,6 @@
+{
+  "name": "Marine Drive — Chander Gari 3D Studio",
+  "description": "Interactive 3D Chander Gari vehicle model, realistic 4x4 leaf-spring physics, procedural diesel & Bangladeshi horn audio studio, and GLB exporter for Marine Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
